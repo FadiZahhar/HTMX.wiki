@@ -1,8 +1,4 @@
-Here’s a detailed documentation for the code you provided, explaining what you did and introducing the concept of HTMX.
-
----
-
-# Documentation: HTMX Essentials Web App
+HTMX Essentials Web App Part 1
 
 ## Overview
 
